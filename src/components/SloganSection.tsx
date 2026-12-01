@@ -15,7 +15,7 @@ const SloganSection = () => {
             className="font-black text-foreground leading-none"
             style={{ fontSize: "clamp(1.8rem, 5vw, 3.5rem)", letterSpacing: "-0.03em" }}
           >
-            Yaxshi Amal Uchun{" "}
+            Yaxşi Amal Uçun{" "}
             <span className="text-primary">Taomlaning</span>
           </h2>
         </div>

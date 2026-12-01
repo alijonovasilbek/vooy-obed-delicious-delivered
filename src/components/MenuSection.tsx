@@ -18,11 +18,11 @@ const bonusTags = [
 ];
 
 const menuItems = [
-  { name: "Osh (Palov)", price: "40 000", img: foodPlov },
+  { name: "Oş (Palov)", price: "40 000", img: foodPlov },
   { name: "Tovuq gril", price: "40 000", img: foodChicken },
   { name: "Golubtsi", price: "40 000", img: foodGolubtsi },
-  { name: "Lag'mon", price: "40 000", img: foodLagman },
-  { name: "Shashlik", price: "40 000", img: foodShashlik },
+  { name: "Lağmon", price: "40 000", img: foodLagman },
+  { name: "Şaşlik", price: "40 000", img: foodShashlik },
   { name: "Manti", price: "40 000", img: foodManti },
   { name: "Somsa", price: "40 000", img: foodSomsa },
   { name: "Qozon kabob", price: "40 000", img: foodKabob },
@@ -76,7 +76,7 @@ const MenuSection = () => {
                     </span>
                   ))}
                 </div>
-                <div className="text-primary font-black text-sm">{item.price} so'm</div>
+                <div className="text-primary font-black text-sm">{item.price} söm</div>
               </div>
             </div>
           ))}
@@ -111,9 +111,9 @@ const MenuSection = () => {
               <CalendarX size={18} className="text-amber-600" />
             </div>
             <div>
-              <p className="font-bold text-sm mb-1">Yakshanba — tozalik kuni 🧹</p>
+              <p className="font-bold text-sm mb-1">Yakşanba — tozalik kuni 🧹</p>
               <p className="text-muted-foreground text-xs leading-relaxed">
-                Har yakshanba dam olamiz. Bu kunda zakazlar qabul qilinmaydi.
+                Har yakşanba dam olamiz. Bu kunda zakazlar qabul qilinmaydi.
               </p>
             </div>
           </div>

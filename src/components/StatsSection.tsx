@@ -3,7 +3,7 @@ import { useInView } from "./useInView";
 
 const stats = [
   { target: 5000, suffix: "+", label: "Mamnun mijozlar", countUp: true },
-  { target: 6, suffix: "", label: "Haftada ish kuni", countUp: true },
+  { target: 6, suffix: "", label: "Haftada iş kuni", countUp: true },
   { target: 50, suffix: "+", label: "Xilma-xil taomlar", countUp: true },
 ];
 

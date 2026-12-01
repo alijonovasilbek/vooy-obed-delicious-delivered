@@ -9,12 +9,12 @@ const steps = [
   },
   {
     icon: Truck,
-    title: "12:30 – 13:30 oralig'ida ishxona yoki uyingizga yetkazib beramiz",
+    title: "12:30 – 13:30 oraliğida işxona yoki uyingizga yetkazib beramiz",
     desc: "",
   },
   {
     icon: UtensilsCrossed,
-    title: "Issiq va mazali tushliklarimizdan rohatlaning",
+    title: "Issiq va mazali tuşliklarimizdan rohatlaning",
     desc: "",
   },
 ];
@@ -27,7 +27,7 @@ const HowItWorksSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-20">
           <h2 className="text-3xl md:text-5xl font-bold">
-            Buyurtma berish tartibi!
+            Buyurtma beriş tartibi!
           </h2>
         </div>
 

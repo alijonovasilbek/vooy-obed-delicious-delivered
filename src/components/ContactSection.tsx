@@ -10,7 +10,7 @@ const ContactSection = () => {
         <h2
           className={`text-xl md:text-2xl font-semibold mb-10 max-w-md mx-auto leading-relaxed ${isInView ? "animate-fade-up" : "opacity-0"}`}
         >
-          <span className="text-foreground">Qo'ng'iroq qiling yoki Telegram orqali yozing —</span>{" "}
+          <span className="text-foreground">Qönğiroq qiling yoki Telegram orqali yozing —</span>{" "}
           <span className="text-primary">tez javob beramiz!</span>
         </h2>
 

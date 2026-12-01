@@ -9,32 +9,32 @@ import { useInView } from "./useInView";
 
 const faqs = [
   {
-    q: "Buyurtmani qanday berish mumkin?",
+    q: "Buyurtmani qanday beriş mumkin?",
     a: "Telegram orqali @vooyobedadmin ga yozing. Biz tezda javob beramiz!",
   },
   {
-    q: "Yetkazib berish qaysi hududlarga amalga oshiriladi?",
-    a: "Hozirda Toshkent shahri bo'ylab yetkazib berish xizmatini ko'rsatamiz. Yangi hududlar qo'shilmoqda.",
+    q: "Yetkazib beriş qaysi hududlarga amalga oşiriladi?",
+    a: "Hozirda Toşkent şahri böylab yetkazib beriş xizmatini körsatamiz. Yangi hududlar qöşilmoqda.",
   },
   {
-    q: "Minimal buyurtma summasi qancha?",
-    a: "Minimal buyurtma summasi 40 000 so'm. Har bir set tarkibida taom, non, salat va suv bonus sifatida beriladi.",
+    q: "Minimal buyurtma summasi qança?",
+    a: "Minimal buyurtma summasi 40 000 söm. Har bir set tarkibida taom, non, salat va suv bonus sifatida beriladi.",
   },
   {
-    q: "Yetkazib berish bepulmi?",
-    a: "11:30 gacha buyurtma berganlarga yetkazib berish — TEKIN! Undan keyin berilgan buyurtmalar uchun yetkazib berish pullik. To'liq ma'lumot uchun @vooyobedadmin ga yozing.",
+    q: "Yetkazib beriş bepulmi?",
+    a: "11:30 gaça buyurtma berganlarga yetkazib beriş — TEKIN! Undan keyin berilgan buyurtmalar uçun yetkazib beriş pullik. Töliq ma'lumot uçun @vooyobedadmin ga yozing.",
   },
   {
-    q: "Taomnoma har kuni o'zgaradimi?",
-    a: "Ha, har kuni yangi taomnoma tayyorlanadi. Bugungi menyuni Telegram kanalimizda ko'rishingiz mumkin.",
+    q: "Taomnoma har kuni özgaradimi?",
+    a: "Ha, har kuni yangi taomnoma tayyorlanadi. Bugungi menyuni Telegram kanalimizda körişingiz mumkin.",
   },
   {
-    q: "To'lov qanday usulda amalga oshiriladi?",
-    a: "Naqd pul, Click, Payme, bank kartasi va bank o'tkazmasi orqali to'lash mumkin.",
+    q: "Tölov qanday usulda amalga oşiriladi?",
+    a: "Naqd pul, Click, Payme, bank kartasi va bank ötkazmasi orqali tölaş mumkin.",
   },
   {
-    q: "Yakshanba kunlari ham ishlaysizmi?",
-    a: "Yo'q. Har yakshanba — tozalik kuni! Bu kunda zakazlar qabul qilinmaydi. Dam olish kunimizni tushunganingiz uchun rahmat 🧹",
+    q: "Yakşanba kunlari ham işlaysizmi?",
+    a: "Yöq. Har yakşanba — tozalik kuni! Bu kunda zakazlar qabul qilinmaydi. Dam oliş kunimizni tuşunganingiz uçun rahmat 🧹",
   },
 ];
 
@@ -50,7 +50,7 @@ const FAQSection = () => {
             FAQ
           </div>
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Tez-tez so'raladigan savollar
+            Tez-tez söraladigan savollar
           </h2>
           <p className="text-muted-foreground text-lg">
             Savollaringiz bormi? Bizda javoblar bor.
@@ -79,13 +79,13 @@ const FAQSection = () => {
           style={{ animationDelay: "0.3s" }}
         >
           <p className="text-muted-foreground mb-4">
-            Hali ham savollaringiz bormi? Biz yordam berishga tayyormiz.
+            Hali ham savollaringiz bormi? Biz yordam berişga tayyormiz.
           </p>
           <a
             href="#contact"
             className="inline-flex bg-primary text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:scale-105 transition-transform"
           >
-            Bog'lanish
+            Boğlaniş
           </a>
         </div>
       </div>

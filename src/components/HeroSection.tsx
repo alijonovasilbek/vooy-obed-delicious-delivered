@@ -104,7 +104,7 @@ const HeroSection = () => {
           className="text-5xl md:text-7xl lg:text-8xl font-black text-primary-foreground mb-6 leading-tight animate-fade-up"
           style={{ animationDelay: "0.15s" }}
         >
-          Tushlik kerakmi?
+          Tuşlik kerakmi?
         </h1>
 
         <div
@@ -114,8 +114,8 @@ const HeroSection = () => {
           <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse shrink-0" />
           <span className="text-primary-foreground/90 text-xs md:text-sm font-medium text-center">
             <span className="block md:hidden">Buyurtma: 9:00 - 11:30</span>
-            <span className="block md:hidden">Yetkazish: 12:30 - 13:30</span>
-            <span className="hidden md:inline whitespace-nowrap">Buyurtma qabul qilish 9:00 - 11:30 &nbsp;|&nbsp; Yetkazish: 12:30 - 13:30</span>
+            <span className="block md:hidden">Yetkaziş: 12:30 - 13:30</span>
+            <span className="hidden md:inline whitespace-nowrap">Buyurtma qabul qiliş 9:00 - 11:30 &nbsp;|&nbsp; Yetkaziş: 12:30 - 13:30</span>
           </span>
         </div>
 
@@ -123,7 +123,7 @@ const HeroSection = () => {
           className="text-primary-foreground/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 animate-fade-up"
           style={{ animationDelay: "0.4s" }}
         >
-          Har kuni o'zgaruvchan taomnoma, tez va sifatli yetkazib berish
+          Har kuni özgaruvçan taomnoma, tez va sifatli yetkazib beriş
         </p>
 
         <div
@@ -135,7 +135,7 @@ const HeroSection = () => {
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-3 rounded-full text-sm font-bold hover:scale-105 transition-transform shadow-lg shadow-primary/30"
           >
             <CalendarCheck size={16} />
-            Buyurtma berish
+            Buyurtma beriş
           </a>
           <a
             href="https://t.me/vooyobedadmin"

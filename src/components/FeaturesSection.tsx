@@ -4,23 +4,23 @@ import { useInView } from "./useInView";
 const features = [
   {
     icon: CalendarDays,
-    title: "O'zgaruvchan Taomnoma",
+    title: "Özgaruvçan Taomnoma",
     desc: "Har kuni turli xil mazali taomlar tayyorlanadi.",
   },
   {
     icon: ChefHat,
-    title: "Mohir oshpazlar",
-    desc: "Tajribali va professional oshpazlar jamoasi siz uchun taom tayyorlaydi.",
+    title: "Mohir oşpazlar",
+    desc: "Tajribali va professional oşpazlar jamoasi siz uçun taom tayyorlaydi.",
   },
   {
     icon: Clock,
-    title: "12:30 – 13:30 yetkazish",
-    desc: "Tushlik vaqtida to'g'ridan-to'g'ri sizning manzilingizga.",
+    title: "12:30 – 13:30 yetkaziş",
+    desc: "Tuşlik vaqtida töğridan-töğri sizning manzilingizga.",
   },
   {
     icon: ShieldCheck,
     title: "100% Halol va sifatli",
-    desc: "Faqat barra va sifatli mahsulotlar ishlatiladi. Halolligi kafolatlanadi.",
+    desc: "Faqat barra va sifatli mahsulotlar işlatiladi. Halolligi kafolatlanadi.",
   },
 ];
 
@@ -35,7 +35,7 @@ const FeaturesSection = () => {
             Nega aynan <span className="text-primary">Vooy Obed</span>?
           </h2>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-            Biz bilan tushlik — har doim mazali va qulay
+            Biz bilan tuşlik — har doim mazali va qulay
           </p>
         </div>
 
