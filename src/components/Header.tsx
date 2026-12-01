@@ -1,8 +1,17 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { Link } from "react-router-dom";
 
-const Header = () => {
-  const [scrolled, setScrolled] = useState(false);
+interface HeaderProps {
+  /** Hero rasmi bo'lmagan sahifalar uchun doim oq fon */
+  solid?: boolean;
+  /** Buyurtma tugmasini yashirish (masalan, Menyu sahifasida) */
+  hideOrder?: boolean;
+}
+
+const Header = ({ solid = false, hideOrder = false }: HeaderProps) => {
+  const [scrolledDown, setScrolled] = useState(false);
+  const scrolled = solid || scrolledDown;
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -12,10 +21,10 @@ const Header = () => {
   }, []);
 
   const links = [
-    { label: "Afzalliklar", href: "#features" },
-    { label: "Menyu", href: "#menu" },
-    { label: "Buyurtma", href: "#contact" },
-    { label: "FAQ", href: "#faq" },
+    { label: "Afzalliklar", href: "/#features" },
+    { label: "Menyu", href: "/menu" },
+    ...(hideOrder ? [] : [{ label: "Buyurtma", href: "/#contact" }]),
+    { label: "FAQ", href: "/#faq" },
   ];
 
   return (
@@ -25,7 +34,7 @@ const Header = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-4 md:px-8">
-        <a href="#" className="flex items-center gap-2 text-xl font-bold">
+        <Link to="/" className="flex items-center gap-2 text-xl font-bold">
           <img
             src="/logo.png"
             alt="Vooy Obed"
@@ -34,26 +43,28 @@ const Header = () => {
           <span className={scrolled ? "text-foreground" : "text-primary-foreground"}>
             <span className="text-primary">Vooy</span> Obed
           </span>
-        </a>
+        </Link>
 
         <nav className="hidden md:flex items-center gap-8">
           {links.map((l) => (
-            <a
+            <Link
               key={l.href}
-              href={l.href}
+              to={l.href}
               className={`text-sm font-medium transition-colors hover:text-primary ${
                 scrolled ? "text-foreground" : "text-primary-foreground/90"
               }`}
             >
               {l.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
-            className="bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
-          >
-            Buyurtma
-          </a>
+          {!hideOrder && (
+            <Link
+              to="/#contact"
+              className="bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
+            >
+              Buyurtma
+            </Link>
+          )}
         </nav>
 
         <button
@@ -67,22 +78,24 @@ const Header = () => {
       {menuOpen && (
         <div className="md:hidden glass-strong mt-2 mx-4 rounded-2xl p-6 animate-scale-in">
           {links.map((l) => (
-            <a
+            <Link
               key={l.href}
-              href={l.href}
+              to={l.href}
               onClick={() => setMenuOpen(false)}
               className="block py-3 text-foreground font-medium hover:text-primary transition-colors"
             >
               {l.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
-            onClick={() => setMenuOpen(false)}
-            className="block mt-4 bg-primary text-primary-foreground text-center px-5 py-3 rounded-full font-semibold"
-          >
-            Buyurtma
-          </a>
+          {!hideOrder && (
+            <Link
+              to="/#contact"
+              onClick={() => setMenuOpen(false)}
+              className="block mt-4 bg-primary text-primary-foreground text-center px-5 py-3 rounded-full font-semibold"
+            >
+              Buyurtma
+            </Link>
+          )}
         </div>
       )}
     </header>

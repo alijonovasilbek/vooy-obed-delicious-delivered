@@ -8,4 +8,11 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="uz" href="https://vooyobed.com/"/>
   </url>
+  <url>
+    <loc>https://vooyobed.com/menu</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://vooyobed.com/menu"/>
+  </url>
 </urlset>
